@@ -30,7 +30,6 @@ def part_two():
     pos = 0
     D = 0
     while len(line) > 0:
-        #costs = {colour : ((pos-1 + i) % L)+1 for i, colour in enumerate(colours)}
         costs = {colour : ((i-(pos+1)) % L)+ 1 for i, colour in enumerate(colours)}
         print(costs, pos, colours[pos], line)
         next_colour = sorted(line, key=lambda x: costs[x], reverse=True)[0]
